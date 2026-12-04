@@ -1,0 +1,161 @@
+{
+  "case_id": "example-demo-001",
+  "input_id": "03019c26a3f3ca11",
+  "status": "success",
+  "status_reason": "all 5 sentences covered (1 changed); conservation audit passed with 0 blocking findings",
+  "register": "abstract",
+  "language": "en",
+  "source": {
+    "file": "examples/demo-case/input/case.json",
+    "sources": [
+      {
+        "path": "text",
+        "chars": 449,
+        "sha256": "03019c26a3f3ca11"
+      }
+    ],
+    "chars": 449,
+    "sha256": "03019c26a3f3ca11a8592bbd64745f7fed5c957d75cca5494240e810ef17de2d"
+  },
+  "polished_text": "Background: Recent studies suggest that cold exposure may improve sleep quality in healthy adults. We enrolled 24 participants (age 20-35 years) and measured sleep efficiency (%) over 14 nights. The intervention group showed an increase of 3.1 percentage points (95% CI 0.4-5.8, p = 0.04) [7]. These findings may indicate that cold exposure is associated with better sleep, although the small sample limits generalization. Larger trials are needed.",
+  "edits": [
+    {
+      "location": "p1s1",
+      "source_span": [
+        0,
+        99
+      ],
+      "original": "Background: Recent studies suggests that cold exposure may improve sleep quality in healthy adults.",
+      "revised": "Background: Recent studies suggest that cold exposure may improve sleep quality in healthy adults.",
+      "type": "grammar",
+      "reason": "主谓一致：studies 为复数，suggests 改为 suggest；may 保留。"
+    },
+    {
+      "location": "p1s2",
+      "source_span": [
+        100,
+        195
+      ],
+      "original": "We enrolled 24 participants (age 20-35 years) and measured sleep efficiency (%) over 14 nights.",
+      "revised": "We enrolled 24 participants (age 20-35 years) and measured sleep efficiency (%) over 14 nights.",
+      "type": "no-change",
+      "reason": "句子无语言缺陷，24、20-35、14 原样保留。"
+    },
+    {
+      "location": "p1s3",
+      "source_span": [
+        196,
+        294
+      ],
+      "original": "The intervention group showed an increase of 3.1 percentage points (95% CI 0.4-5.8, p = 0.04) [7].",
+      "revised": "The intervention group showed an increase of 3.1 percentage points (95% CI 0.4-5.8, p = 0.04) [7].",
+      "type": "no-change",
+      "reason": "数值、置信区间、p 值与引用均需原样保留。"
+    },
+    {
+      "location": "p1s4",
+      "source_span": [
+        295,
+        423
+      ],
+      "original": "These findings may indicate that cold exposure is associated with better sleep, although the small sample limits generalization.",
+      "revised": "These findings may indicate that cold exposure is associated with better sleep, although the small sample limits generalization.",
+      "type": "no-change",
+      "reason": "may indicate 与 associated with 的限定强度必须保留，未改为因果。"
+    },
+    {
+      "location": "p1s5",
+      "source_span": [
+        424,
+        449
+      ],
+      "original": "Larger trials are needed.",
+      "revised": "Larger trials are needed.",
+      "type": "no-change",
+      "reason": "句子无缺陷，保留原句。"
+    }
+  ],
+  "terminology": [
+    {
+      "term": "cold exposure",
+      "final": "cold exposure",
+      "en": "cold exposure",
+      "zh": "冷暴露",
+      "first_at": "p1s1",
+      "variants": [
+        "cold stress"
+      ],
+      "unified": true,
+      "note": "全文统一 cold exposure；不换用 cold stress。"
+    },
+    {
+      "term": "sleep efficiency",
+      "final": "sleep efficiency",
+      "en": "sleep efficiency",
+      "zh": "睡眠效率",
+      "first_at": "p1s2",
+      "variants": [
+        "sleep effective rate"
+      ],
+      "unified": true,
+      "note": "固定术语，首现即此写法。"
+    }
+  ],
+  "hedge_changes": [],
+  "semantic_changes": [],
+  "uncertainties": [
+    "None identified; the conservation audit reported no blocking findings."
+  ],
+  "audit": {
+    "pass": true,
+    "blocking": 0,
+    "warnings": 0,
+    "counts": {
+      "sentences": 5,
+      "edits": 5,
+      "changed": 1,
+      "no_change": 4,
+      "style_hits": 0,
+      "terms": 2,
+      "variants_remaining": 0
+    },
+    "violations": []
+  },
+  "runtime": {
+    "skill": "academic-language-polish",
+    "version": "2.2.0",
+    "generated_at": "2026-01-01T00:00:00Z",
+    "work_dir": ".t/demo-work"
+  },
+  "contract": {
+    "required": [
+      "case_id",
+      "status",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ],
+    "present": [
+      "case_id",
+      "status",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ],
+    "missing": [],
+    "raw": [
+      "case_id",
+      "status",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ],
+    "note": "every required field is present at the top level of result.json"
+  }
+}

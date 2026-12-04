@@ -1,0 +1,43 @@
+{
+  "case_id": "example-demo-001",
+  "provenance": "Synthetic demonstration text authored for this skill package. Not an official case, not a prepared answer.",
+  "task": "Polish this abstract paragraph for a journal; keep every number, citation and claim strength.",
+  "text": "Background: Recent studies suggests that cold exposure may improve sleep quality in healthy adults. We enrolled 24 participants (age 20-35 years) and measured sleep efficiency (%) over 14 nights. The intervention group showed an increase of 3.1 percentage points (95% CI 0.4-5.8, p = 0.04) [7]. These findings may indicate that cold exposure is associated with better sleep, although the small sample limits generalization. Larger trials are needed.",
+  "output_contract": [
+    "case_id",
+    "status",
+    "polished_text",
+    "edits",
+    "terminology",
+    "hedge_changes",
+    "uncertainties"
+  ],
+  "glossary": {
+    "terms": [
+      {
+        "term": "cold exposure",
+        "final": "cold exposure",
+        "en": "cold exposure",
+        "zh": "冷暴露",
+        "first_at": "p1s1",
+        "variants": [
+          "cold stress"
+        ],
+        "unified": true,
+        "note": "全文统一 cold exposure；不换用 cold stress。"
+      },
+      {
+        "term": "sleep efficiency",
+        "final": "sleep efficiency",
+        "en": "sleep efficiency",
+        "zh": "睡眠效率",
+        "first_at": "p1s2",
+        "variants": [
+          "sleep effective rate"
+        ],
+        "unified": true,
+        "note": "固定术语，首现即此写法。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# runtime contract (pinned image: python base, no third-party dependencies)
+image: python-slim
+entry: src/reproduce.py            # 包级体检 + 53 项回归；评测时 Skill 按 SKILL.md 被平台加载
+args:
+  - intake:    python scripts/intake.py --case /input/case.json --task /input/task.md --work /app/work
+  - edits:     python scripts/seed_edits.py --work /app/work   # 骨架后逐句改写
+  - audit:     python scripts/audit.py --work /app/work
+  - assemble:  python scripts/assemble.py --work /app/work --output /app/output
+  - selfcheck: python scripts/selfcheck.py --work /app/work --output /app/output
+
+dependencies: stdlib-only          # 纯标准库（re/json/argparse/difflib 等），无 pip 安装
+runtime:
+  python: ">=3.8"
+inputs:
+  - /input/task.md                 # 任务说明、目标文体、特殊要求
+  - /input/case.json               # 待处理文本、output_contract、可选内嵌术语表
+outputs:
+  - result.json        # 唯一必需机器可读交付（case_id/polished_text/edits/terminology/...）
+  - polished_text.md   # 可编辑润色稿
+  - change-log.md      # 逐句修改说明（含未改句）
+  - terminology.md     # 冻结术语表
+  - audit.json         # 确定性审计摘要
+uncertainty_policy: 材料不足/冲突/需作者确认 → uncertainties[] 明确标注，status=partial；不编造、不整段重写

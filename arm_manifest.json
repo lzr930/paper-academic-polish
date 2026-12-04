@@ -1,0 +1,188 @@
+{
+  "arm_version": "1.0",
+  "paper": {
+    "title": "写作02｜学术语言润色",
+    "challenge_id": "product-arena-02-7051d92d",
+    "target_claims": [
+      "改得对：语法/句法/搭配/标点硬错误被真正改掉，而不是换一种说法掩盖",
+      "说得像：术语全篇统一、语域贴合目标文体，仍像同行写的学术文本",
+      "没改坏：限定强度、数据、单位、引用编号、图表指向逐句守恒审计，未声明变化即 blocking",
+      "讲得清：每处修改有原文、改文、类型与理由，第三方可据此判断该不该改"
+    ]
+  },
+  "entrypoint": "src/reproduce.py",
+  "entrypoint_args": [
+    "--demo-case",
+    "examples/demo-case/input/case.json"
+  ],
+  "execution": {
+    "log_path": "results/run.txt",
+    "exit_code": 0,
+    "ran_at": "2026-12-04T13:00:00Z",
+    "ran_by": "agent:academic-language-polish",
+    "wall_time_s": 3.2,
+    "note": "run.txt 为一次真实运行的日志（exit 0，53 项回归全过）；管线时间戳由 POLISH_FIXED_TIME 固定，两次运行逐字节一致"
+  },
+  "skills": {
+    "name": "academic-language-polish",
+    "language": "python (stdlib only)",
+    "modules": [
+      "polishlib",
+      "intake",
+      "seed_edits",
+      "merge_edits",
+      "audit",
+      "review",
+      "assemble",
+      "selfcheck",
+      "reproduce",
+      "write_trace"
+    ],
+    "execution": "results/run.txt 为一次真实运行，exit 0",
+    "inputs": "case.json（含可选内嵌 glossary）+ task.md",
+    "outputs": "result.json + polished_text.md + change-log.md + terminology.md + audit.json"
+  },
+  "qa": {
+    "audit_ok": true,
+    "audit_blocking": 0,
+    "audit_warnings": 0,
+    "sentences": 5,
+    "changed": 1,
+    "terms": 2,
+    "status": "success",
+    "selfcheck": "53 checks passed (3 cases full pipeline + adversarial seeded defects + determinism + honest empty-input failure)",
+    "reproduce": "RESULT: PASS (structure + frontmatter + committed demo + 53-check regression)",
+    "comparison": "tests/comparison.md: skill 0 blocking vs simulated baseline 4/2/2 on the three fixtures, reproducible via tests/compare_conditions.py"
+  },
+  "evidence_map": {
+    "result": "examples/demo-case/output/result.json",
+    "polished_text": "examples/demo-case/output/polished_text.md",
+    "change_log": "examples/demo-case/output/change-log.md",
+    "terminology": "examples/demo-case/output/terminology.md",
+    "audit": "examples/demo-case/output/audit.json",
+    "diff": "examples/demo-case/output/changes.diff.txt",
+    "inputs": "examples/demo-case/input/（case.json、task.md）"
+  },
+  "trace": {
+    "files": [],
+    "step_count": 20,
+    "note": "trace 由 src/write_trace.py 生成到包外路径，随提交命令 --trace 上传（平台资源类型白名单）"
+  },
+  "bundle_files": [
+    "Dockerfile.txt",
+    "README.md",
+    "SKILL.md",
+    "assets/glossary-seed.json",
+    "assets/style-rules.json",
+    "characterization.json",
+    "environment/resources.yaml",
+    "examples/demo-case/input/case.json",
+    "examples/demo-case/input/task.md",
+    "examples/demo-case/output/audit.json",
+    "examples/demo-case/output/change-log.md",
+    "examples/demo-case/output/changes.diff.txt",
+    "examples/demo-case/output/polished_text.md",
+    "examples/demo-case/output/result.json",
+    "examples/demo-case/output/terminology.md",
+    "references/case-intake.md",
+    "references/hedge-strength.md",
+    "references/minimal-edit-policy.md",
+    "references/output-contract.md",
+    "references/quality-rubric.md",
+    "references/register-guide.md",
+    "references/terminology-governance.md",
+    "references/translationese-catalog.md",
+    "references/workflow.md",
+    "requirements.txt",
+    "results/run.txt",
+    "scripts/assemble.py",
+    "scripts/audit.py",
+    "scripts/intake.py",
+    "scripts/merge_edits.py",
+    "scripts/polishlib.py",
+    "scripts/review.py",
+    "scripts/seed_edits.py",
+    "scripts/selfcheck.py",
+    "src/reproduce.py",
+    "src/write_trace.py",
+    "tests/compare_conditions.py",
+    "tests/comparison.md",
+    "tests/fixtures/case-a-abstract/case.json",
+    "tests/fixtures/case-a-abstract/good.edits.txt",
+    "tests/fixtures/case-a-abstract/task.md",
+    "tests/fixtures/case-b-terminology/case.json",
+    "tests/fixtures/case-b-terminology/good.edits.txt",
+    "tests/fixtures/case-b-terminology/task.md",
+    "tests/fixtures/case-c-translationese/case.json",
+    "tests/fixtures/case-c-translationese/good.edits.txt",
+    "tests/fixtures/case-c-translationese/task.md",
+    "tests/run_tests.py"
+  ],
+  "artifacts": [
+    {
+      "id": "audit-json",
+      "path": "examples/demo-case/output/audit.json",
+      "type": "data",
+      "format": "json",
+      "checksum_sha256": "9041bbd2419292d572dde4498ee4c7045e3249b962cee3feb78ccf36caab420a",
+      "bytes": 421
+    },
+    {
+      "id": "change-log-md",
+      "path": "examples/demo-case/output/change-log.md",
+      "type": "data",
+      "format": "doc",
+      "checksum_sha256": "8f62ad178ce61d3ff612a5e17c326eca0483673127e5c46ba896e494acd6a774",
+      "bytes": 1555
+    },
+    {
+      "id": "changes-diff-txt",
+      "path": "examples/demo-case/output/changes.diff.txt",
+      "type": "data",
+      "format": "data",
+      "checksum_sha256": "e424107dd32f90027b6e3338958c982ea20d2777f8cc43e0229f676790792d91",
+      "bytes": 935
+    },
+    {
+      "id": "polished_text-md",
+      "path": "examples/demo-case/output/polished_text.md",
+      "type": "data",
+      "format": "doc",
+      "checksum_sha256": "56f4ac863083a7386395c6c7ff41b5b7412d3a8d4c3525ae0e5087e0a9797d8a",
+      "bytes": 466
+    },
+    {
+      "id": "result-json",
+      "path": "examples/demo-case/output/result.json",
+      "type": "data",
+      "format": "json",
+      "checksum_sha256": "82bdef4b4df0e011a118fdfe39dead511d5510f734375c4c10edd69bfade70f5",
+      "bytes": 4947
+    },
+    {
+      "id": "terminology-md",
+      "path": "examples/demo-case/output/terminology.md",
+      "type": "data",
+      "format": "doc",
+      "checksum_sha256": "eae6d6ec9e6330a2a407f104118ff5a9dc2f43409a82208f959bb3d9d0cdd934",
+      "bytes": 445
+    }
+  ],
+  "inputs": [
+    {
+      "path": "examples/demo-case/input/case.json",
+      "bytes": 1617,
+      "checksum_sha256": "0afdba8469e479bc15c2ff1edc3397e4daad884eb1d8f48588b7b6a0c3fc142c"
+    },
+    {
+      "path": "examples/demo-case/input/task.md",
+      "bytes": 192,
+      "checksum_sha256": "3120ef99a8b1ba02c354cd5c06deee31f380e719aebf4794308ce1d43b7199ad"
+    }
+  ],
+  "run_log_tail": [
+    "ALL CHECKS PASSED",
+    "test exit code: 0",
+    "RESULT: PASS"
+  ]
+}

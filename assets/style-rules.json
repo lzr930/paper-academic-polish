@@ -1,0 +1,150 @@
+{
+  "version": "1.0.0",
+  "notes": "Net-new style lint rules. Applied to the revised sentence only; a hit already present in the original is not counted. severity=low is advisory.",
+  "rules": [
+    {
+      "id": "colloquial-en",
+      "language": "en",
+      "pattern": "\\b(?:a lot of|lots of|huge|really|very|actually|basically|pretty much|kind of|sort of|stuff|things?)\\b",
+      "severity": "low",
+      "message": "colloquial intensifier or vague noun in academic prose",
+      "suggestion": "delete the intensifier or use a precise quantity"
+    },
+    {
+      "id": "marketing-en",
+      "language": "en",
+      "pattern": "\\b(?:revolutionary|groundbreaking|game-changing|unprecedented|remarkable|world-class|best-in-class|paradigm-shifting)\\b",
+      "severity": "low",
+      "message": "promotional adjective without evidence",
+      "suggestion": "state the measured property instead"
+    },
+    {
+      "id": "contraction-en",
+      "language": "en",
+      "pattern": "\\b(?:don't|doesn't|didn't|isn't|aren't|wasn't|weren't|can't|won't|it's|that's)\\b",
+      "severity": "low",
+      "message": "contraction is too informal for journal prose",
+      "suggestion": "expand to the full form"
+    },
+    {
+      "id": "filler-en",
+      "language": "en",
+      "pattern": "\\b(?:it is worth noting that|it should be noted that|it is important to note that|needless to say|as a matter of fact)\\b",
+      "severity": "low",
+      "message": "empty metadiscourse",
+      "suggestion": "delete the frame and state the point directly"
+    },
+    {
+      "id": "wordy-in-order-to",
+      "language": "en",
+      "pattern": "\\bin order to\\b",
+      "severity": "low",
+      "message": "wordy infinitive frame",
+      "suggestion": "use 'to'"
+    },
+    {
+      "id": "wordy-due-to-the-fact",
+      "language": "en",
+      "pattern": "\\bdue to the fact that\\b",
+      "severity": "low",
+      "message": "wordy causal frame",
+      "suggestion": "use 'because'"
+    },
+    {
+      "id": "overclaim-en",
+      "language": "en",
+      "pattern": "\\b(?:obviously|of course|undoubtedly|as is well known|everyone knows)\\b",
+      "severity": "low",
+      "message": "asserts agreement instead of evidence",
+      "suggestion": "delete or cite evidence"
+    },
+    {
+      "id": "nominalization-en",
+      "language": "en",
+      "pattern": "\\b(?:make use of|carry out|perform an? (?:analysis|evaluation|investigation) of|conduct an? (?:analysis|study) of)\\b",
+      "severity": "low",
+      "message": "light verb + nominalization hides the action",
+      "suggestion": "use the direct verb (use, analyse, study)"
+    },
+    {
+      "id": "redundant-intensifier-en",
+      "language": "en",
+      "pattern": "\\b(?:completely|totally|absolutely|extremely|highly)\\b",
+      "severity": "low",
+      "message": "redundant intensifier",
+      "suggestion": "delete unless the degree is quantified"
+    },
+    {
+      "id": "etc-in-formal",
+      "language": "en",
+      "pattern": "\\betc\\.?",
+      "severity": "low",
+      "message": "'etc.' in a formal list is vague",
+      "suggestion": "name the remaining items or write 'including ...'"
+    },
+    {
+      "id": "sentence-start-conjunction",
+      "language": "en",
+      "pattern": "^(?:And|But|So|Also)\\b",
+      "severity": "low",
+      "message": "sentence opens with a coordinating conjunction",
+      "suggestion": "use a subordinator or merge with the previous sentence"
+    },
+    {
+      "id": "first-person-plural-zh",
+      "language": "zh",
+      "pattern": "(?<![我])我们",
+      "severity": "low",
+      "message": "第一人称在中文期刊论文中通常改为“本文/本研究”",
+      "suggestion": "改为“本文”或“本研究”"
+    },
+    {
+      "id": "colloquial-zh",
+      "language": "zh",
+      "pattern": "非常|挺|搞|弄|东西|一下|大大的|比较(?:好|差)|很多",
+      "severity": "low",
+      "message": "口语化表达",
+      "suggestion": "改为中性学术表达"
+    },
+    {
+      "id": "marketing-zh",
+      "language": "zh",
+      "pattern": "重大突破|国际领先|填补空白|世界首创|颠覆性|革命性",
+      "severity": "low",
+      "message": "宣传化用语，缺少证据",
+      "suggestion": "改为可量化的效果描述"
+    },
+    {
+      "id": "metadiscourse-zh",
+      "language": "zh",
+      "pattern": "众所周知|显而易见|值得注意的是|综上所述|毋庸置疑",
+      "severity": "low",
+      "message": "元话语或套话",
+      "suggestion": "删除框架，直接陈述结论"
+    },
+    {
+      "id": "nominalization-zh",
+      "language": "zh",
+      "pattern": "进行了[^，。；]{0,12}(?:研究|分析|探讨|实验)|对[^，。；]{0,20}进行了[^，。；]{0,8}",
+      "severity": "low",
+      "message": "“进行+名词”结构冗余",
+      "suggestion": "直接用动词，如“分析了”“研究了”"
+    },
+    {
+      "id": "empty-property-zh",
+      "language": "zh",
+      "pattern": "具有[^，。；]{0,12}的(?:特点|特性|优势|优点)|起到了[^，。；]{0,12}的作用",
+      "severity": "low",
+      "message": "空泛的属性描述",
+      "suggestion": "写出具体属性或作用机制"
+    },
+    {
+      "id": "absolute-zh",
+      "language": "zh",
+      "pattern": "完全|一定|必然|总是|从来",
+      "severity": "low",
+      "message": "绝对化表述，若原文无数据支撑应保留限定",
+      "suggestion": "核对原文强度，必要时保留限定词"
+    }
+  ]
+}

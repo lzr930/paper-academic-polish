@@ -1,0 +1,9 @@
+{"id":"p1s1","revised":"Background: Intermittent fasting (IF) has been increasingly studied in older adults, but its effect on working memory remains unclear.","type":"usage","reason":"现在完成时更贴合“持续被研究”的时间含义；保留 unclear 的限定强度。"}
+{"id":"p1s2","revised":"We examined whether 12 weeks of IF improves working memory in adults aged 65-79 years.","type":"usage","reason":"people aged 改为 adults aged，更符合期刊摘要的简洁表述；12 周与年龄区间原样保留。"}
+{"id":"p1s3","revised":"In this randomized trial, 48 participants were assigned to IF or a control diet.","type":"grammar","reason":"主谓一致：participants 为复数，was 改为 were；48 未改。"}
+{"id":"p1s4","revised":"The primary outcome was response accuracy (%) on the n-back task.","type":"no-change","reason":"句子本身无语言缺陷，按最小编辑原则保留。"}
+{"id":"p1s5","revised":"The results of the trial suggest that IF may improve accuracy by 4.2 percentage points (95% CI 1.1-7.3, p = 0.03) [12].","type":"grammar","reason":"主谓一致：results 为复数，suggests 改为 suggest；may、数值、置信区间、p 值与引用 [12] 均未动。"}
+{"id":"p1s6","revised":"The control group showed an increase of 1.0 percentage point.","type":"no-change","reason":"句子无缺陷，1.0 与单位原样保留。"}
+{"id":"p1s7","revised":"The intervention did not increase the number of adverse events (3 vs 2, p = 0.41).","type":"no-change","reason":"否定与数值均需原样保留，保留原句。"}
+{"id":"p1s8","revised":"These findings suggest that IF may be associated with modest improvements in working memory, although the small sample limits generalization.","type":"clarity","reason":"删除重复的 may suggest 叠加，保留 suggest + may 的等级 2 限定；相关关系措辞未改为因果。"}
+{"id":"p1s9","revised":"Larger trials are needed to confirm these results.","type":"no-change","reason":"句子无缺陷，保留原句。"}

@@ -1,0 +1,41 @@
+arm-polish package validation
+root=C:\Users\lizongrui\Documents\deepseek-harness\default-workspace\deliverable\arm-polish
+SKILL.md                                         ok
+README.md                                        ok
+environment/resources.yaml                       ok
+references/workflow.md                           ok
+references/output-contract.md                    ok
+references/hedge-strength.md                     ok
+references/terminology-governance.md             ok
+references/minimal-edit-policy.md                ok
+references/translationese-catalog.md             ok
+references/register-guide.md                     ok
+references/quality-rubric.md                     ok
+references/case-intake.md                        ok
+scripts/intake.py                                ok
+scripts/seed_edits.py                            ok
+scripts/merge_edits.py                           ok
+scripts/audit.py                                 ok
+scripts/review.py                                ok
+scripts/assemble.py                              ok
+scripts/selfcheck.py                             ok
+scripts/polishlib.py                             ok
+assets/glossary-seed.json                        ok
+assets/style-rules.json                          ok
+tests/run_tests.py                               ok
+tests/comparison.md                              ok
+tests/fixtures/case-a-abstract/case.json         ok
+tests/fixtures/case-b-terminology/case.json      ok
+tests/fixtures/case-c-translationese/case.json   ok
+examples/demo-case/input/case.json               ok
+examples/demo-case/input/task.md                 ok
+examples/demo-case/output/result.json            ok
+SKILL.md frontmatter: checked
+demo-case committed result: ok
+running regression suite (53 checks) ...
+[PASS] empty:exit2
+
+53 checks, 0 failed
+ALL CHECKS PASSED
+test exit code: 0
+RESULT: PASS

@@ -1,0 +1,5 @@
+{"id":"p1s1","revised":"To address the low energy conversion efficiency of existing photovoltaic devices, we investigate a new interface passivation strategy.","type":"translationese","reason":"删除 In order to 与 carry out the research on 的直译框架，改为直接动词 investigate；未改研究对象与主张。"}
+{"id":"p1s2","revised":"The proposed strategy has the advantages of simple preparation and low cost.","type":"translationese","reason":"删除 It is worth noting that 与 has the characteristics of 的名物化直译，改为 has the advantages of；未增加新事实。"}
+{"id":"p1s3","revised":"The preliminary experiments have been completed, and the results show that the device efficiency increased by 1.8 percentage points (from 21.2% to 23.0%).","type":"clarity","reason":"已完成的时态与 show 的证据强度保留；被动改主动以明确主语；1.8、21.2%、23.0% 均未改。"}
+{"id":"p1s4","revised":"This project is expected to provide a new route for the industrialization of high-efficiency solar cells.","type":"usage","reason":"way 改为 route 更符合申请书语域；is expected to 的前瞻限定保留。"}
+{"id":"p1s5","revised":"In the next stage, we will establish a complete evaluation system.","type":"clarity","reason":"句末时间状语前置，信息重心更清楚；will 的未来计划未改。"}

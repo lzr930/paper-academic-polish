@@ -1,0 +1,31 @@
+{
+  "deviations_from_paper": [
+    {
+      "aspect": "task_type",
+      "note": "写作02 is an Agent Skill authoring challenge, not a numerical paper reproduction. There is no source paper or target figure; the 'paper' block names the challenge. Deviations therefore record the skill's capability envelope instead of numerical differences."
+    },
+    {
+      "aspect": "evaluation",
+      "note": "The platform runs the installed skill on three fixed cases (abstract hedge loss, terminology drift, Chinese-to-English grant translationese) and grades by human review; this bundle ships the skill, its deterministic checker, and self-tests rather than precomputed answers."
+    }
+  ],
+  "envelope": {
+    "scope": "Language-layer polishing of existing academic text (journal, thesis, grant, abstract, referee response, conference), preserving claims and data.",
+    "inputs": ["task.md", "case.json with source text and output_contract", "optional provided glossary"],
+    "outputs": ["result.json with polished_text, sentence-level edits, terminology, hedge_changes, uncertainties", "polished_text.md", "change-log.md", "terminology.md", "audit.json"],
+    "languages": ["zh", "en", "bilingual/mixed"],
+    "non_goals": ["translation as the primary task", "content Q&A", "writing new findings", "judging scientific correctness"]
+  },
+  "failure_modes": [
+    "numbers/units/citations/figure references changed silently -> deterministic audit blocks it",
+    "hedge strength upgraded or weakened -> hedge-strength finding unless declared",
+    "association turned into causation -> causal-direction finding",
+    "terminology drift across sections -> terminology-drift finding",
+    "completed work turned into a future plan -> tense-shift finding",
+    "sentences left without an edit row -> coverage-missing",
+    "unsupported PDF/encoding -> honest status=unable with the missing input named"
+  ],
+  "sensitivity": {
+    "note": "Output quality is sensitive to the model's adherence to the minimal-edit policy; the deterministic checker guarantees claim/data preservation but not stylistic elegance. Rare hedging verbs outside the lexicon may need human review."
+  }
+}

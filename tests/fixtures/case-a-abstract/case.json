@@ -1,0 +1,65 @@
+{
+  "case_id": "synthetic-a-abstract",
+  "provenance": "Synthetic fixture authored for self-testing. Not an official evaluation case.",
+  "task": {
+    "register": "journal",
+    "language": "en",
+    "instruction": "Polish the abstract for a clinical journal. Keep every number, unit, citation and the strength of the claims."
+  },
+  "materials": [
+    {
+      "name": "abstract",
+      "text": "Background: Intermittent fasting (IF) is increasingly studied in older adults, but its effect on working memory remains unclear. We examined whether 12 weeks of IF improves working memory in people aged 65-79 years. In this randomized trial, 48 participants was assigned to IF or a control diet. The primary outcome was response accuracy (%) on the n-back task. The results of the trial suggests that IF may improve accuracy by 4.2 percentage points (95% CI 1.1-7.3, p = 0.03) [12]. The control group showed an increase of 1.0 percentage point. The intervention did not increase the number of adverse events (3 vs 2, p = 0.41). These findings may suggest that IF is associated with modest improvements in working memory, although the small sample limits generalization. Larger trials are needed to confirm these results."
+    }
+  ],
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ]
+  },
+  "glossary": {
+    "terms": [
+      {
+        "term": "intermittent fasting (IF)",
+        "final": "intermittent fasting (IF)",
+        "en": "intermittent fasting (IF)",
+        "zh": "间歇性禁食",
+        "first_at": "p1s1",
+        "variants": [
+          "IF diet",
+          "fasting intervention"
+        ],
+        "unified": true,
+        "note": "首现写全称并括注缩写 IF，其后统一用 IF。"
+      },
+      {
+        "term": "working memory",
+        "final": "working memory",
+        "en": "working memory",
+        "zh": "工作记忆",
+        "first_at": "p1s1",
+        "variants": [
+          "memory function"
+        ],
+        "unified": true,
+        "note": "固定术语。"
+      },
+      {
+        "term": "n-back task",
+        "final": "n-back task",
+        "en": "n-back task",
+        "zh": "n-back 任务",
+        "first_at": "p1s4",
+        "variants": [],
+        "unified": true,
+        "note": "小写 n-back 为领域惯例；N-back 视为同一写法。"
+      }
+    ]
+  }
+}

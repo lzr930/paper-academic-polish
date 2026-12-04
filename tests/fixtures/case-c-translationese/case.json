@@ -1,0 +1,40 @@
+{
+  "case_id": "synthetic-c-translationese",
+  "provenance": "Synthetic fixture authored for self-testing. Not an official evaluation case.",
+  "register": "grant",
+  "language": "en",
+  "text": "In order to solve the problem of low energy conversion efficiency of the existing photovoltaic devices, we carry out the research on a new interface passivation strategy. It is worth noting that the proposed strategy has the characteristics of simple preparation and low cost. We have completed the preliminary experiments, and the results show that the efficiency of the device is increased by 1.8 percentage points (from 21.2% to 23.0%). This project is expected to provide a new way for the industrialization of high-efficiency solar cells. We will establish a complete evaluation system in the next stage.",
+  "output_contract": {
+    "polished_text": "complete polished proposal text",
+    "edits": "sentence-level original/revised log",
+    "terminology": "frozen terminology table",
+    "hedge_changes": "declared claim-strength changes",
+    "uncertainties": "items needing human confirmation"
+  },
+  "glossary": {
+    "terms": [
+      {
+        "term": "interface passivation",
+        "final": "interface passivation",
+        "en": "interface passivation",
+        "zh": "界面钝化",
+        "first_at": "p1s1",
+        "variants": [
+          "surface passivation"
+        ],
+        "unified": true,
+        "note": "统一 interface passivation。"
+      },
+      {
+        "term": "energy conversion efficiency",
+        "final": "energy conversion efficiency",
+        "en": "energy conversion efficiency",
+        "zh": "光电转换效率",
+        "first_at": "p1s1",
+        "variants": [],
+        "unified": true,
+        "note": "全文统一 energy conversion efficiency；如期刊要求可后续全局替换为 power conversion efficiency (PCE)，需作者确认。"
+      }
+    ]
+  }
+}

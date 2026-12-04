@@ -1,0 +1,14 @@
+{"id":"p1s1","revised":"1. 引言","type":"no-change","reason":"标题原样保留。"}
+{"id":"p2s1","revised":"近年来，卷积神经网络在医学图像分割中得到了广泛应用。","type":"no-change","reason":"句子无语言缺陷，保留原句。"}
+{"id":"p2s2","revised":"然而，现有方法在边界区域的分割精度仍然不足。","type":"no-change","reason":"句子无语言缺陷，保留原句。"}
+{"id":"p2s3","revised":"本文提出一种基于注意力机制的卷积神经网络，用于提升边界分割的稳定性。","type":"no-change","reason":"首现术语完整，保留原句。"}
+{"id":"p3s1","revised":"2. 方法","type":"no-change","reason":"标题原样保留。"}
+{"id":"p4s1","revised":"本研究采用训练集对模型进行训练，并在验证集上选择超参数。","type":"register","reason":"删除第一人称“我们”，改为“本研究”；术语“训练数据集”统一为“训练集”。"}
+{"id":"p4s2","revised":"该卷积神经网络包含四个编码阶段。","type":"terminology","reason":"“卷积网”统一为冻结写法“卷积神经网络”。"}
+{"id":"p4s3","revised":"注意力机制用于加权不同尺度的特征。","type":"terminology","reason":"“注意力模型”统一为“注意力机制”。"}
+{"id":"p5s1","revised":"3. 结果","type":"no-change","reason":"标题原样保留。"}
+{"id":"p6s1","revised":"与传统的卷积神经网络相比，本文方法在测试集上的 Dice 系数提高了 2.3%（95% CI 0.8–3.8）。","type":"no-change","reason":"数值、置信区间与单位原样保留，句子无缺陷。"}
+{"id":"p6s2","revised":"强化学习被用于调整后处理阈值。","type":"terminology","reason":"“增强学习”统一为领域惯用译名“强化学习”。"}
+{"id":"p7s1","revised":"4. 讨论","type":"no-change","reason":"标题原样保留。"}
+{"id":"p8s1","revised":"结果表明，注意力机制能够改善边界区域的分割效果。","type":"no-change","reason":"“表明”等级 4 的强度保留，未升级为“证明”。"}
+{"id":"p8s2","revised":"但该结论仍需在更多数据集上验证。","type":"no-change","reason":"保留“仍需验证”的限定，未强化结论。"}

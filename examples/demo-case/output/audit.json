@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "blocking": 0,
+  "warning_count": 0,
+  "generated_at": "2026-01-01T00:00:00Z",
+  "work": ".t/demo-work",
+  "counts": {
+    "sentences": 5,
+    "edits": 5,
+    "changed": 1,
+    "no_change": 4,
+    "style_hits": 0,
+    "terms": 2,
+    "variants_remaining": 0
+  },
+  "violations": [],
+  "warnings": [],
+  "accepted_changes": [],
+  "terminology_finals": [
+    "cold exposure",
+    "sleep efficiency"
+  ]
+}
